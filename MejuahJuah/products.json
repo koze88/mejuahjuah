@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Sarung Karo",
+    "price": 200000,
+    "image": "sarung.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Batik Karo",
+    "price": 250000,
+    "image": "batik.jpg"
+  }
+]

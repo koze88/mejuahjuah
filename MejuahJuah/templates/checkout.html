@@ -1,0 +1,12 @@
+<h1>Checkout</h1>
+
+{% for item in items %}
+<p>{{ item.name }} - Rp{{ item.price }}</p>
+{% endfor %}
+
+<h2>Total: Rp{{ total }}</h2>
+
+<button>Bayar (manual dulu)</button>
+
+<br><br>
+<a href="/">Kembali</a>
